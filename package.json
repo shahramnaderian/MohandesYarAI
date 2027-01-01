@@ -5,7 +5,10 @@
   "description": "Telegram AI assistant for building engineers",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "tail": "npx wrangler tail"
   },
   "engines": {
     "node": ">=18"
