@@ -15,7 +15,7 @@
 3. در Bindings:
    - Workers AI binding با نام `AI`.
    - KV namespace binding با نام `NEWS_KV` و namespace موجود `MOHANDESYAR_NEWS`.
-4. Cron Triggers را روی UTC تنظیم کنید: `30 5 * * *`, `30 10 * * *`, `30 15 * * *` (معادل ۹، ۱۴ و ۱۹ تهران در زمان استاندارد).
+4. Cron Triggers را روی UTC تنظیم کنید: `30 5 * * *`, `30 10 * * *`, `30 15 * * *` (معادل ۹، ۱۴ و ۱۹ به وقت تهران).
 5. پس از Deploy، یک بار آدرس `https://<worker-domain>/setup?key=<SETUP_SECRET>` را باز کنید تا وب‌هوک تلگرام ثبت شود. این نشانی را عمومی نکنید.
 
 ## نکته مهم درباره KV
